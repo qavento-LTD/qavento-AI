@@ -1,8 +1,7 @@
 # qavento-AI
-## download python 
+## build model for linux only.
 
-> build model for linux only.
-
+_ downlaod python3
 
 ## for linux 
 ~~~
