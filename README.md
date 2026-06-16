@@ -1,11 +1,8 @@
 # qavento-AI
-build chat 
+## download python 
 
+> build model for linux only.
 
-
-> qavento bulid qavento AI
-
-*** download python ***
 
 ## for linux 
 ~~~
